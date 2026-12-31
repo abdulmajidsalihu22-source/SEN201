@@ -1,42 +1,78 @@
-# SEN201: Software Processes, Maturity and Metrics
+# SEN 201 Lab 2: Software Processes, Maturity and Metrics
 
-**Name:** Salihu Abdulmajid
+**Name:** Salihu Abdulmajid  
 **Matric Number:** 2025/1/103486SW
 
-## Objectives
-- Match process models to project characteristics.
-- Apply maturity levels to find process gaps.
+## 1. Objectives and Tools
+
+**Objectives**
+
+- Match software process models to project characteristics.
+- Assess process maturity and plan an improvement.
 - Calculate and interpret process metrics.
 
-## Tools
-Microsoft Word, SEN201 lecture concepts and the CMMI maturity levels.
+**Tools:** Laptop, Microsoft Word, Git and GitHub (**tag: lab-02**).
 
-## Exercise 1: Process Model Selection
+## 2. Exercise 1: Process Model Selection Matrix
 
-| Project | Model | Requirements | Risk | Delivery |
+| Project Profile | Recommended Model | Requirement Stability | Risk and Cadence | Justification |
 |---|---|---|---|---|
-| (a) Infusion control software | Spiral | Mostly stable; safety needs may be refined | Very high: errors can harm patients, so each cycle reduces hazards | One certified release after internal cycles |
-| (b) University portal | Agile (Scrum) | Keep evolving | Moderate | Frequent releases in short sprints |
-| (c) AI grading prototype | Prototyping | Unclear | High uncertainty about accuracy, fairness and user needs | Quick prototypes refined by feedback |
-| (d) Tax reporting module | Waterfall | Fixed and set by regulation | Low to moderate | One planned release |
+| Medical infusion control | **Spiral** | Fairly stable | Very high risk; iterative risk cycles with validated releases | Safety hazards are analysed and reduced in each cycle before building further. |
+| University portal | **Agile (Scrum)** | Keep evolving | Moderate risk; 2–4 week sprints | Services can evolve through regular user feedback. |
+| AI-assisted grading prototype | **Prototyping** | Unclear | High uncertainty; early, frequent demos | Stakeholders can try ideas early and clarify what they need. |
+| Government tax module | **Waterfall** | Fixed scope | Low to moderate risk; one planned release | Sequential stages and documentation suit a well-defined scope. |
 
-## Exercise 2: Maturity Assessment and Roadmap
-The group is at CMMI Level 1 (Initial) because success depends on individual heroics rather than a repeatable process. To reach Level 2 (Managed):
+## 3. Exercise 2: Process Maturity Assessment
 
-1. **Plan and track:** record requirements, estimate work, assign responsibilities and check progress weekly.
-2. **Control changes and quality:** use Git, agree basic coding standards and require a code review before merging.
-3. **Measure and follow up:** log every defect, track late builds and DRE, and check that the agreed process is being followed.
+**Scenario:** The team relies on heroic individual effort, has no coding standards, does no root cause analysis and ships late builds without formal reviews.
 
-**Figure 1: Three-step roadmap from Level 1 to Level 2**
+**Rating: Level 1 (Initial).** Success depends on individuals rather than a repeatable process.
 
-![Three-step roadmap from Level 1 to Level 2](2025-1-103486SW_SEN201_Lab02_Figure1.png)
+**Roadmap to Level 2 (Repeatable, called “Managed” in CMMI)**
 
-## Exercise 3: Process Metrics
-DRE = 28 ÷ 40 × 100 = **70%**
+1. **Plan and Track:** Record requirements, estimate work, assign owners and review progress weekly.
+2. **Control Changes:** Use Git, manage requirement changes and keep repeatable, tagged builds.
+3. **Assure Quality:** Adopt coding standards, review code before merging and log every defect.
 
-Rework Ratio = 48 ÷ (160 + 48) × 100 = **23.1%**
+![Improvement path from Level 1 to Level 2]
 
-A DRE of 70% means 30% of defects reached users, so reviews and testing need strengthening. The rework ratio shows that nearly a quarter of the effort went into fixing defects.
+Figure 1: Improvement path from Level 1 to Level 2
 
-## Reflection on Engineering Trade-offs
+## 4. Exercise 3: Process Metrics
+
+**Data:** 40 total defects (28 found internally, 12 found by users); 160 person-hours coding; 48 person-hours fixing.
+
+**Defect Removal Efficiency (DRE)**
+
+DRE = (Defects found before release ÷ Total defects) × 100
+
+DRE = (28 ÷ 40) × 100 = **70%**
+
+**Rework Ratio**
+
+Total effort = 160 + 48 = **208 person-hours**
+
+Rework Ratio = (Rework effort ÷ Total effort) × 100
+
+Rework Ratio = (48 ÷ 208) × 100 = **23.1%**
+
+**Interpretation:** A DRE of **70%** means **30%** of defects escaped to users, so testing and reviews need to improve. A Rework Ratio of **23.1%** means too much effort goes into fixing rather than building.
+
+## 5. Reflection on Engineering Trade-offs
+
 Spiral and Waterfall give more control and documentation but respond more slowly to change. Agile and Prototyping give faster feedback but need active stakeholders and care to avoid uncontrolled scope or weak design.
+
+## 6. Version Control Evidence
+
+Repository: <https://github.com/abdulmajidsalihu22-source/SEN201> (folder **Lab02**, tag **lab-02**).
+
+Commits made while preparing this report:
+
+- **9dd9d53**: Update SEN201_Lab02_Report.md
+- **93e6619**: Add files via upload
+
+Screenshot of the commit history:
+
+![Commit history of the SEN201 repository]
+
+Figure 2: Commit history of the SEN201 repository
