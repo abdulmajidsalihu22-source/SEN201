@@ -29,15 +29,7 @@ The group is at CMMI Level 1 (Initial) because success depends on individual her
 
 **Figure 1: Three-step roadmap from Level 1 to Level 2**
 
-Level 1: Initial (current)
-↓
-Step 1: Plan and track
-↓
-Step 2: Control changes and quality
-↓
-Step 3: Measure and follow up
-↓
-Level 2: Managed (target)
+![Three-step roadmap from Level 1 to Level 2](2025-1-103486SW_SEN201_Lab02_Figure1.png)
 
 ## Exercise 3: Process Metrics
 DRE = 28 ÷ 40 × 100 = **70%**
