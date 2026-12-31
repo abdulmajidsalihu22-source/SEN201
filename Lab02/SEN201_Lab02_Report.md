@@ -1,4 +1,4 @@
-# SEN 201 Lab 2: Software Processes, Maturity and Metrics (Alternative Study Copy)
+# SEN 201 Lab 2: Software Processes, Maturity and Metrics
 
 **Name:** Salihu Abdulmajid  
 **Matric Number:** 2025/1/103486SW
@@ -15,32 +15,32 @@
 
 ## 2. Exercise 1: Process Model Selection Matrix
 
-| Project Profile             | Recommended Model | Requirement Stability                | Risk and Cadence                              | Justification                                                                       |
-|-----------------------------|-------------------|--------------------------------------|-----------------------------------------------|-------------------------------------------------------------------------------------|
-| Online banking service      | Spiral            | Requirements may change              | High risk; repeated risk reviews and releases | Risk analysis at each cycle helps identify security and reliability concerns early. |
-| Student course registration | Agile (Scrum)     | Changes with student and staff needs | Moderate risk; short development sprints      | Frequent demonstrations allow users to give feedback before features are finalised. |
-| New AI study assistant      | Prototyping       | Initially unclear                    | High uncertainty; quick prototype reviews     | A working prototype helps stakeholders clarify functions and improve requirements.  |
-| Payroll reporting system    | Waterfall         | Mostly fixed                         | Moderate risk; planned sequential stages      | A defined scope and clear records make a staged approach practical.                 |
+| Project Profile | Primary Model | Requirement Stability | Risk and Cadence | Justification |
+|---|---|---|---|---|
+| (a) Safety-critical medical infusion control software | V-Model | Stable and clearly specified | Very high risk; planned release after full verification | Each development stage is linked to testing, giving traceable evidence that safety requirements are met. |
+| (b) University portal with evolving student services | Agile (Scrum) | Changing | Moderate risk; frequent releases in short sprints | Services can be added and refined using feedback from students and staff. |
+| (c) Ambiguous AI-assisted grading prototype needing early stakeholder feedback | Prototyping | Unclear | High uncertainty about accuracy and fairness; rapid prototype reviews | Lecturers and students can try an early version and clarify requirements before full development. |
+| (d) Fixed-scope government tax reporting module | Waterfall | Fixed | Moderate compliance risk; single planned delivery | A defined scope and formal documentation suit sequential stages and approvals. |
 
 ## 3. Exercise 2: Process Maturity Assessment
 
-Scenario: Developers follow personal habits, project tasks are not consistently tracked, changes are informal, and defects are fixed without examining their causes.
+**Scenario:** The development group relies on heroic individual effort, lacks documented coding standards, rarely analyzes defect root causes, and ships late builds without formal reviews.
 
-Assessment: Level 1 (Initial). Work is unpredictable because the team has not established consistent procedures that can be repeated across projects.
+**Assessment:** Level 1 (Initial) on the 5-level scale. Success depends on individuals rather than a repeatable process.
 
-Improvement plan towards Level 2 (Managed)
+**Improvement plan towards Level 2 (Managed)**
 
-1. Plan and monitor: Define tasks, estimate the effort required, assign responsibility and compare progress with the plan at regular meetings.
-2. Manage requirements and changes: Record agreed requirements, review change requests and use version control to maintain traceable builds.
-3. Strengthen quality practices: Apply shared coding rules, conduct peer reviews and record defects so that the team can follow up on them.
+1. **Plan and monitor:** Break work into tasks, estimate effort, assign owners and check progress weekly so delays are seen early.
+2. **Set standards and control changes:** Document coding standards, record agreed requirements and use version control for all changes and builds.
+3. **Review and track defects:** Require peer review before each release, log every defect and record the root cause of serious ones.
 
 ![Steps for improving process maturity]
 
-Figure 1: Practical steps for improving process maturity
+*Figure 1: Practical steps for improving process maturity*
 
 ## 4. Exercise 3: Process Metrics
 
-Data: 40 defects were recorded: 28 before release and 12 after release. Development required 160 person-hours, while corrections required 48 person-hours.
+**Data:** 40 total defects: 28 caught during internal reviews and testing, and 12 reported by users after release. Initial coding took 160 person-hours and fixing defects took 48 person-hours.
 
 **Defect Removal Efficiency (DRE)**
 
@@ -50,17 +50,17 @@ DRE = (28 / 40) × 100 = 70%
 
 **Rework Ratio**
 
-Combined effort = Development effort + Rework effort = 160 + 48 = 208 person-hours.
+Combined effort = Development effort + Rework effort = 160 + 48 = 208 person-hours
 
 Rework ratio = (Hours spent correcting work / Combined effort) × 100
 
 Rework ratio = (48 / 208) × 100 = 23.1%
 
-Interpretation: The 70% DRE indicates that 28 of the 40 defects were found internally, while 12 reached users. The 23.1% rework ratio shows the share of total recorded effort used for corrections.
+**Interpretation:** A DRE of 70% means 30% of defects escaped to users, so reviews and testing need to be stronger. A rework ratio of 23.1% means almost a quarter of recorded effort went into fixing defects. Together they show that process quality needs improvement through earlier reviews, better testing and defect prevention.
 
 ## 5. Reflection on Engineering Trade-offs
 
-Process models involve trade-offs. Spiral is useful when risks need repeated evaluation, while Waterfall supports projects with stable requirements and planned documentation. Agile encourages frequent feedback, and Prototyping helps clarify uncertain requirements. The choice should reflect project risk, change frequency and stakeholder availability.
+Process models involve trade-offs. The V-Model gives strong verification for safety-critical work but is less flexible when requirements change. Waterfall suits stable, documented projects, Agile supports frequent feedback, and Prototyping clarifies uncertain requirements. The choice should reflect risk, requirement stability and delivery needs.
 
 ## 6. Version Control Evidence
 
@@ -71,8 +71,8 @@ Commits made while preparing this report:
 - **9dd9d53**: Update SEN201_Lab02_Report.md
 - **93e6619**: Add files via upload
 
-Screenshots of the commit history and the lab-02 release:
+Screenshot of the commit history:
 
 ![Commit history of the SEN201 repository]
 
-Commit history of the SEN201 repository
+*Commit history of the SEN201 repository*
